@@ -3,7 +3,7 @@
 This is my first JavaScript button project. When you click the button, the text changes.
 
  Live Demo
-https://sirclemx.github.io/My-first-Js-project/
+https://sirclemx.github.io/My-first-Js-project-/
 
  What I Learned
 - How to connect HTML, CSS, and JavaScript together
